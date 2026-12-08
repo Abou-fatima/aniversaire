@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Anniversaire fata</title>
+  <meta name="claude:search"
+    content="Page de célébration animée pour les deux ans à Fata School, le 15 décembre 2026. Feux d’artifice colorés qui explosent dans tous les sens, compte à rebours et bouton pour lancer des fusées. Ciel de nuit étoilé, titres dorés, style fête d’anniversaire.">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="stars"></div>
+  <canvas id="c"></canvas>
+  <main>
+    <div class="small">🎉 Joyeux anniversaire 🎉</div>
+    <div class="big">2</div>
+    <h1>ans dans Fata School !</h1>
+    <div class="name">ALPHA OUSMANE BAH</div>
+    <p>Deux années de défis, d’apprentissage et de progression inoubliables. Célébrons ensemble le <strong>15 décembre
+        2026</strong> ! 🎆</p>
+    <div class="badge">
+      <svg viewBox="0 0 64 64" aria-label="Logo Fata">
+        <rect width="64" height="64" rx="10" fill="#FFD400" /><text x="32" y="43" text-anchor="middle"
+          font-family="Consolas,Menlo,monospace" font-weight="800" font-size="30" fill="#2a1a3a">{f}</text>
+      </svg>
+      <div class="t">
+        <div class="n">Fata School</div>
+        <div class="xp"><span id="xp">0</span> <small>XP gagnés</small></div>
+        <div class="bar"><i id="bar"></i></div>
+      </div>
+    </div>
+  </main>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="fl">
+        <g fill="currentColor">
+          <ellipse cx="0" cy="-9" rx="5" ry="9" />
+          <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(60)" />
+          <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(120)" />
+          <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(180)" />
+          <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(240)" />
+          <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(300)" />
+        </g>
+        <circle r="5" fill="#ffd54a" />
+        <circle r="2" fill="#ff9a3c" />
+      </g>
+      <g id="potbody">
+        <path d="M58 176H142L132 236H68Z" fill="#c8643c" />
+        <path d="M58 176H142L139 192H61Z" fill="#e07a4a" opacity=".5" />
+        <rect x="50" y="162" width="100" height="18" rx="6" fill="#e07a4a" />
+        <rect x="50" y="162" width="100" height="5" rx="3" fill="#ffa073" opacity=".6" />
+        <ellipse cx="100" cy="164" rx="46" ry="4" fill="#4a2a1a" />
+        <rect x="38" y="236" width="124" height="9" rx="3" fill="#8a5a3a" />
+        <path d="M68 245L100 266L132 245Z" fill="#6e4528" />
+      </g>
+      <g id="flowers">
+        <g fill="none" stroke="#3fae5a" stroke-width="3.5" stroke-linecap="round">
+          <path d="M100 168Q98 110 100 58" />
+          <path d="M96 168Q80 130 56 100" />
+          <path d="M104 168Q130 130 146 95" />
+          <path d="M98 168Q90 150 78 130" />
+          <path d="M102 168Q112 150 123 126" />
+        </g>
+        <g fill="#4cc86c">
+          <ellipse cx="84" cy="150" rx="14" ry="6" transform="rotate(-35 84 150)" />
+          <ellipse cx="118" cy="148" rx="14" ry="6" transform="rotate(35 118 148)" />
+          <ellipse cx="90" cy="118" rx="11" ry="5" transform="rotate(-50 90 118)" />
+          <ellipse cx="112" cy="108" rx="11" ry="5" transform="rotate(45 112 108)" />
+        </g>
+        <use href="#fl" transform="translate(100 56) scale(1.8)" style="color:#ff6fa5" />
+        <use href="#fl" transform="translate(55 99) scale(1.4)" style="color:#ffb84a" />
+        <use href="#fl" transform="translate(146 94) scale(1.5)" style="color:#b58cff" />
+        <use href="#fl" transform="translate(77 128) scale(1.1)" style="color:#ff5a6a" />
+        <use href="#fl" transform="translate(124 124) scale(1.2)" style="color:#6fd3ff" />
+      </g>
+      <g id="sunf">
+        <g fill="#ffc61a">
+          <ellipse cy="-13" rx="4.5" ry="9" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(30)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(60)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(90)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(120)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(150)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(180)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(210)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(240)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(270)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(300)" />
+          <ellipse cy="-13" rx="4.5" ry="9" transform="rotate(330)" />
+        </g>
+        <circle r="9" fill="#6b3a1a" />
+        <circle r="5" fill="#44240f" />
+      </g>
+      <g id="tul">
+        <path d="M-8 0C-9-12-5-22 0-26C5-22 9-12 8 0Q0 6-8 0Z" fill="currentColor" />
+        <path d="M-8 0C-9-12-5-22-1-26C-3-14-3-6 0 3Z" fill="#fff" opacity=".25" />
+        <path d="M-8 0L-4-12L0-4L4-12L8 0Z" fill="#000" opacity=".12" />
+      </g>
+      <g id="sunflowers">
+        <g fill="none" stroke="#3d9a4f" stroke-width="5" stroke-linecap="round">
+          <path d="M100 168Q97 110 100 66" />
+          <path d="M95 168Q75 140 58 104" />
+          <path d="M105 168Q128 135 144 100" />
+        </g>
+        <g fill="#4cc86c">
+          <ellipse cx="82" cy="148" rx="17" ry="7" transform="rotate(-40 82 148)" />
+          <ellipse cx="120" cy="146" rx="17" ry="7" transform="rotate(40 120 146)" />
+          <ellipse cx="92" cy="112" rx="12" ry="5" transform="rotate(-55 92 112)" />
+        </g>
+        <use href="#sunf" transform="translate(100 62) scale(1.5)" />
+        <use href="#sunf" transform="translate(57 100) scale(1.1)" />
+        <use href="#sunf" transform="translate(145 96) scale(1.2)" />
+      </g>
+      <g id="tulips">
+        <g fill="none" stroke="#3fae5a" stroke-width="3.5" stroke-linecap="round">
+          <path d="M100 168Q99 120 100 70" />
+          <path d="M96 168Q75 130 62 98" />
+          <path d="M104 168Q125 130 140 95" />
+          <path d="M92 168Q86 150 82 126" />
+          <path d="M108 168Q114 150 120 124" />
+        </g>
+        <g fill="#4cc86c">
+          <ellipse cx="84" cy="152" rx="20" ry="5" transform="rotate(-55 84 152)" />
+          <ellipse cx="117" cy="152" rx="20" ry="5" transform="rotate(55 117 152)" />
+        </g>
+        <use href="#tul" transform="translate(100 70) scale(1.9)" style="color:#ff4d6d" />
+        <use href="#tul" transform="translate(62 98) rotate(-18) scale(1.6)" style="color:#ff9f43" />
+        <use href="#tul" transform="translate(140 95) rotate(18) scale(1.6)" style="color:#c77dff" />
+        <use href="#tul" transform="translate(82 126) rotate(-10) scale(1.3)" style="color:#ff8fb8" />
+        <use href="#tul" transform="translate(120 124) rotate(10) scale(1.3)" style="color:#ffe14d" />
+      </g>
+    </defs>
+  </svg>
+  <div class="pot l"><svg viewBox="0 0 200 268" aria-hidden="true">
+      <use href="#potbody" />
+      <use href="#sunflowers" class="sway" />
+    </svg></div>
+  <div class="pot r"><svg viewBox="0 0 200 268" aria-hidden="true">
+      <use href="#potbody" />
+      <use href="#tulips" class="sway" />
+    </svg></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
